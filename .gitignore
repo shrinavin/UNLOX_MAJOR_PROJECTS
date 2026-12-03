@@ -7,3 +7,5 @@ __pycache__/
 !.env.example
 .streamlit/secrets.toml
 .DS_Store
+
+*_DEMO.mp4
