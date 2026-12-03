@@ -1,0 +1,7 @@
+streamlit==1.68.0
+pypdf==6.21.4
+faiss-cpu==1.16.0
+numpy==2.2.6
+torch>=2.6,<3
+transformers==4.57.6
+sentencepiece==0.2.3

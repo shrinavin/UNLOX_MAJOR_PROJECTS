@@ -1,0 +1,39 @@
+skill,category,aliases,practice
+Python,Programming,python,Write a script that validates and aggregates a CSV.
+SQL,Databases,sql|structured query language,Write joins and window functions against a small sales database.
+Excel,Analysis,excel|microsoft excel,Build a pivot table and reconcile its totals against source rows.
+Pandas,Analysis,pandas,Clean a CSV and verify the result with row counts and missing-value checks.
+Power BI,Analysis,power bi|powerbi,Build a dashboard with a date filter and two documented measures.
+Statistics,Analysis,statistics|statistical analysis|statistical inference,Calculate and interpret a confidence interval for a sample mean.
+Machine Learning,Machine learning,machine learning|ml,Train a baseline model with separate training and test splits.
+scikit-learn,Machine learning,scikit-learn|scikit learn|sklearn,Use a scikit-learn pipeline to preprocess and classify tabular data.
+Model Evaluation,Machine learning,model evaluation|cross-validation|cross validation|confusion matrix|f1 score|f1-score|precision and recall,Evaluate two classifiers with a confusion matrix and F1 score.
+FastAPI,Engineering,fastapi|fast api,Wrap a model in a validated prediction endpoint and test a malformed request.
+Docker,Engineering,docker|dockerfile,Create a Dockerfile and run the application in a container.
+Large Language Models,Language AI,large language model|large language models|llm|llms,Compare model responses for several instruction prompts and record failure cases.
+Embeddings,Language AI,embedding|embeddings|sentence transformers|sentence-transformers,Measure cosine similarity for paraphrases and unrelated text pairs.
+Vector Search,Language AI,vector search|vector database|vector databases|faiss|chroma db|chromadb|pgvector,Index document vectors and inspect the top three results for a query.
+RAG,Language AI,rag|retrieval augmented generation|retrieval-augmented generation,Build a cited answer over a short document and test an unanswerable question.
+REST APIs,Engineering,rest api|rest apis|restful api|restful apis,Implement and test GET and POST routes with clear status codes.
+NLP,Language AI,nlp|natural language processing,Create a text normalization and tokenization script for short documents.
+Transformers,Language AI,transformers|transformer models|transformer architecture|bert|roberta,Fine-tune a small pretrained model for text classification and record metrics.
+Hugging Face,Language AI,hugging face|huggingface,Load a public model and pin its revision for a repeatable experiment.
+PyTorch,Machine learning,pytorch|torch,Write a training loop that reports validation loss at every epoch.
+OpenCV,Computer vision,opencv|cv2,Resize and threshold a set of images and compare the outputs.
+CNN,Computer vision,cnn|cnns|convolutional neural network|convolutional neural networks,Train a small convolutional network and inspect examples it misclassifies.
+YOLO,Computer vision,yolo|yolov5|yolov8|yolo11,Run object detection on sample images and compare confidence thresholds.
+ETL,Data engineering,etl|elt|extract transform load|data pipelines,Build an ETL script that logs rejected rows and can run twice safely.
+PostgreSQL,Databases,postgresql|postgres,Load a dataset into PostgreSQL and compare a query plan before and after indexing.
+Apache Spark,Data engineering,apache spark|pyspark,Transform two files with PySpark and write a partitioned output dataset.
+Apache Airflow,Data engineering,apache airflow|airflow,Create a DAG with two dependent tasks and test a failed run.
+NumPy,Analysis,numpy,Vectorize a numeric calculation and compare it with a loop.
+Git,Engineering,git,Use a feature branch and resolve a small merge conflict.
+Tableau,Analysis,tableau,Create a dashboard with a parameter and a documented aggregation.
+AWS,Cloud,aws|amazon web services,Prepare a simple deployment and document access and cleanup steps.
+TensorFlow,Machine learning,tensorflow|keras,Train a small model and export it for repeatable inference.
+Java,Programming,java,Build a small service with unit tests for input validation.
+C++,Programming,c++|c++11|c++17|c++20|cpp,Implement a data structure and test empty input and boundary values.
+C#,Programming,c#|c sharp,Create a typed console application that parses a structured file.
+.NET,Engineering,.net|dotnet|asp.net,Build a minimal web API that returns JSON from a local dataset.
+JavaScript,Programming,javascript|js,Fetch data from an API and render loading and error states.
+MySQL,Databases,mysql,Create a relational schema and validate queries against a small fixture.

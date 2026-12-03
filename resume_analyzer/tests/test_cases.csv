@@ -1,0 +1,4 @@
+case,file,expected_top_role,expected_skills
+R01,data-analyst.pdf,Data Analyst,Python|SQL|Excel|Pandas|Power BI|Git
+R02,ml-engineer.docx,Machine Learning Engineer,Python|Machine Learning|scikit-learn|Model Evaluation|FastAPI|Docker|C++|C#|.NET
+R03,nlp-engineer.pdf,NLP Engineer,Python|NLP|Transformers|Hugging Face|PyTorch|Model Evaluation|Embeddings

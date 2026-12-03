@@ -1,0 +1,7 @@
+title,summary,required_skills
+Data Analyst,Clean data and build dashboards that answer business questions.,SQL|Excel|Python|Pandas|Power BI|Statistics
+Machine Learning Engineer,Train and validate models and serve predictions through an API.,Python|Machine Learning|scikit-learn|Model Evaluation|FastAPI|Docker
+AI Engineer,Build language-model applications and evaluate retrieval and responses.,Python|Large Language Models|Embeddings|Vector Search|RAG|REST APIs
+NLP Engineer,Build and evaluate text-processing and transformer-based models.,Python|NLP|Transformers|Hugging Face|PyTorch|Model Evaluation
+Computer Vision Engineer,Train and evaluate detection and image-processing pipelines.,Python|OpenCV|CNN|YOLO|PyTorch|Model Evaluation
+Data Engineer,Build repeatable pipelines that move and transform structured data.,SQL|Python|ETL|PostgreSQL|Apache Spark|Apache Airflow

@@ -1,0 +1,8 @@
+Check,Answer,Cited pages,Result
+Explain OCR,OCR works by converting scanned pages into searchable text.,2,PASS
+Compare topics,Natural Language Processing (NLP) helps software analyze human language. OCR converts scanned page images into searchable text.,"1, 2",PASS
+Summarize three pages,OCR transforms scanned pages into searchable text. ML builds models based on examples. NLP applications include sentiment analysis. APIs define service exchanges.,"1, 2, 3",PASS
+Answer both parts,OCR converts scanned page images into searchable text. One common application of NLP is sentiment analysis.,"1, 2",PASS
+Connect two steps,"To convert scanned pages into searchable text, OCR (Optical Character Recognition) software is used. To analyze the sentiment of scanned pages, Natural Language Processing techniques are employed.","1, 2",PASS
+Decline a missing step,I could not find this information in the uploaded documents.,,PASS
+Reject changed numbers and invented capabilities,(),,PASS

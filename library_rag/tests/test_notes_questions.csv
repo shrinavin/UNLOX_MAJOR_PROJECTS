@@ -1,0 +1,21 @@
+id,question,expected_document,expected_page,expected_answer,previous_question
+N01,What does NLP stand for?,intro-ai-notes.pdf,1,Natural Language Processing,
+N02,What is the full form of n.l.p.?,intro-ai-notes.pdf,1,Natural Language Processing,
+N03,Name one common application of NLP.,intro-ai-notes.pdf,1,sentiment analysis,
+N04,What does OCR stand for?,intro-ai-notes.pdf,2,Optical Character Recognition,
+N05,What does Optical Character Recognition convert scanned page images into?,intro-ai-notes.pdf,2,searchable text,
+N06,What is the full form of APIs?,intro-ai-notes.pdf,2,Application Programming Interface,
+N07,What does ML stand for?,,,Ask for clarification,
+N08,What does XYZ stand for?,,,,
+N09,NLP full form?,intro-ai-notes.pdf,1,Natural Language Processing,
+N10,Explain NLP,intro-ai-notes.pdf,1,human language && sentiment analysis,
+N11,What's the difference between NLP and OCR?,intro-ai-notes.pdf,1|2,analyze human language && searchable text,
+N12,Summarize these notes,intro-ai-notes.pdf,1|2|3,human language && searchable text && Machine Learning,
+N13,Can you give me an example?,intro-ai-notes.pdf,1,sentiment analysis,NLP full form?
+N14,How does it work?,intro-ai-notes.pdf,2,Optical Character Recognition && searchable text,What does OCR stand for?
+N15,Compare NLP with quantum teleportation,,,,
+N16,Give me an example,,,Ask for topic,
+N17,Tell me more,,,Ask for topic,What does XYZ stand for?
+N18,Explain ML,,,Ask for clarification,
+N19,"What does Optical Character Recognition convert scanned page images into, and what is one common application of NLP?",intro-ai-notes.pdf,1|2,searchable text && sentiment analysis,
+N20,"What does OCR stand for, and who first created OCR?",,,,

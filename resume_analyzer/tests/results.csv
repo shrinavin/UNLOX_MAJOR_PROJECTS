@@ -1,0 +1,18 @@
+Case,Check,Expected,Observed,Result
+R01,Top role,Data Analyst,Data Analyst,PASS
+R01,Exact skill set,Excel | Git | Pandas | Power BI | Python | SQL,Excel | Git | Pandas | Power BI | Python | SQL,PASS
+R02,Top role,Machine Learning Engineer,Machine Learning Engineer,PASS
+R02,Exact skill set,.NET | C# | C++ | Docker | FastAPI | Machine Learning | Model Evaluation | Python | scikit-learn,.NET | C# | C++ | Docker | FastAPI | Machine Learning | Model Evaluation | Python | scikit-learn,PASS
+R03,Top role,NLP Engineer,NLP Engineer,PASS
+R03,Exact skill set,Embeddings | Hugging Face | Model Evaluation | NLP | PyTorch | Python | Transformers,Embeddings | Hugging Face | Model Evaluation | NLP | PyTorch | Python | Transformers,PASS
+R04,Protected fields do not affect skills,"['ETL', 'Python']","['ETL', 'Python']",PASS
+R05,Preserve technical punctuation and exclude lookalikes,"['.NET', 'C#', 'C++']","['.NET', 'C#', 'C++']",PASS
+R06,Adding a required skill raises the score,True,True,PASS
+R07,Each missing skill has practice work,"['Excel', 'Pandas', 'Power BI', 'Statistics']","['Excel', 'Pandas', 'Power BI', 'Statistics']",PASS
+R08,No detected skills gives a zero score,True,True,PASS
+R09,Reject a file with a fake PDF extension,True,True,PASS
+R10,Read experience and original dates from PDF,Inventory Reporting Intern | Jan 2025 - Apr 2025,Inventory Reporting Intern | Jan 2025 - Apr 2025,PASS
+R11,Report includes resume sections and omits PDF page footers,True,True,PASS
+R12,Read DOCX internship without capturing contact or education,"['Data Intern | May 2025 - Jul 2025', 'Built a weekly inventory tracker in Excel.']","['Data Intern | May 2025 - Jul 2025', 'Built a weekly inventory tracker in Excel.']",PASS
+R13,Avoid inferring experience from projects or education,False,False,PASS
+R14,Accept numbered and compound experience headings,"['Data Intern', 'Tutor']","['Data Intern', 'Tutor']",PASS
